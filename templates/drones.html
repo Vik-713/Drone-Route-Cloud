@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Drones</title>
+</head>
+
+<body>
+
+<h1>Drone Management</h1>
+
+<table border="1">
+
+<tr>
+    <th>ID</th>
+    <th>Name</th>
+    <th>Battery</th>
+    <th>Status</th>
+</tr>
+
+{% for drone in drones %}
+
+<tr>
+
+<td>{{ drone[0] }}</td>
+<td>{{ drone[1] }}</td>
+<td>{{ drone[2] }}</td>
+<td>{{ drone[3] }}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+</body>
+</html>

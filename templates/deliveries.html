@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Deliveries</title>
+</head>
+
+<body>
+
+<h1>Delivery Management</h1>
+
+<table border="1">
+
+<tr>
+    <th>ID</th>
+    <th>Customer</th>
+    <th>Destination</th>
+    <th>Status</th>
+</tr>
+
+{% for delivery in deliveries %}
+
+<tr>
+
+<td>{{ delivery[0] }}</td>
+<td>{{ delivery[1] }}</td>
+<td>{{ delivery[2] }}</td>
+<td>{{ delivery[3] }}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+</body>
+
+</html>
