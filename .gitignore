@@ -1,0 +1,11 @@
+venv/
+
+__pycache__/
+
+*.pyc
+
+.docker
+
+.env
+
+droneroute_backup.sql
