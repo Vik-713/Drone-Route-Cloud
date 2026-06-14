@@ -1,37 +1,74 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Deliveries</title>
+    <link rel="stylesheet" href="/static/style.css" />
 </head>
 
 <body>
 
-<h1>Delivery Management</h1>
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="/" class="nav-brand">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="7" height="7" rx="1"/>
+                    <rect x="14" y="3" width="7" height="7" rx="1"/>
+                    <rect x="3" y="14" width="7" height="7" rx="1"/>
+                    <rect x="14" y="14" width="7" height="7" rx="1"/>
+                </svg>
+                DroneRoute Cloud
+            </a>
+            <div class="nav-links">
+                <a href="/" class="nav-link">Dashboard</a>
+                <a href="/drones" class="nav-link">Drones</a>
+                <a href="/deliveries" class="nav-link active">Deliveries</a>
+                <a href="/monitoring" class="nav-link">Monitoring</a>
+                <a href="/pricing" class="nav-link">Pricing</a>
+                <a href="/reports" class="nav-link">Reports</a>
+                <a href="/login" class="nav-link">Login</a>
+            </div>
+        </div>
+    </nav>
 
-<table border="1">
+    <main class="container">
+        <header class="page-header">
+            <h1 class="page-title">Delivery Management</h1>
+            <p class="page-subtitle">Track and manage all deliveries</p>
+        </header>
 
-<tr>
-    <th>ID</th>
-    <th>Customer</th>
-    <th>Destination</th>
-    <th>Status</th>
-</tr>
+        <section class="card">
+            <header class="card-header">
+                <h2 class="card-title">Deliveries</h2>
+            </header>
+            <div class="card-body">
+                <div class="table-container">
+                    <table>
+                        <tr>
+                            <th>ID</th>
+                            <th>Customer</th>
+                            <th>Destination</th>
+                            <th>Status</th>
+                        </tr>
 
-{% for delivery in deliveries %}
+                        {% for delivery in deliveries %}
 
-<tr>
+                        <tr>
+                            <td>{{ delivery[0] }}</td>
+                            <td>{{ delivery[1] }}</td>
+                            <td>{{ delivery[2] }}</td>
+                            <td>{{ delivery[3] }}</td>
+                        </tr>
 
-<td>{{ delivery[0] }}</td>
-<td>{{ delivery[1] }}</td>
-<td>{{ delivery[2] }}</td>
-<td>{{ delivery[3] }}</td>
+                        {% endfor %}
 
-</tr>
-
-{% endfor %}
-
-</table>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
 
 </body>
 

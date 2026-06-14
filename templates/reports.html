@@ -1,30 +1,73 @@
 <!DOCTYPE html>
-
-<html>
+<html lang="en">
 
 <head>
-<title>Reports</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reports</title>
+    <link rel="stylesheet" href="/static/style.css" />
 </head>
 
 <body>
 
-<h1>DroneRoute Reports</h1>
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="/" class="nav-brand">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="7" height="7" rx="1"/>
+                    <rect x="14" y="3" width="7" height="7" rx="1"/>
+                    <rect x="3" y="14" width="7" height="7" rx="1"/>
+                    <rect x="14" y="14" width="7" height="7" rx="1"/>
+                </svg>
+                DroneRoute Cloud
+            </a>
+            <div class="nav-links">
+                <a href="/" class="nav-link">Dashboard</a>
+                <a href="/drones" class="nav-link">Drones</a>
+                <a href="/deliveries" class="nav-link">Deliveries</a>
+                <a href="/monitoring" class="nav-link">Monitoring</a>
+                <a href="/pricing" class="nav-link">Pricing</a>
+                <a href="/reports" class="nav-link active">Reports</a>
+                <a href="/login" class="nav-link">Login</a>
+            </div>
+        </div>
+    </nav>
 
-<hr>
+    <main class="container">
+        <header class="page-header">
+            <h1 class="page-title">DroneRoute Reports</h1>
+            <p class="page-subtitle">Platform statistics summary</p>
+        </header>
 
-<p>Total Drones :
-{{ drones }}</p>
+        <section class="stats-grid">
+            <article class="stat-card">
+                <p class="stat-label">Total Drones</p>
+                <p class="stat-value">{{ drones }}</p>
+            </article>
+            <article class="stat-card">
+                <p class="stat-label">Total Deliveries</p>
+                <p class="stat-value">{{ deliveries }}</p>
+            </article>
+            <article class="stat-card">
+                <p class="stat-label">Completed Deliveries</p>
+                <p class="stat-value">{{ completed }}</p>
+            </article>
+        </section>
 
-<p>Total Deliveries :
-{{ deliveries }}</p>
-
-<p>Completed Deliveries :
-{{ completed }}</p>
-
-<hr>
-
-<p>Platform Status :
-Operational</p>
+        <section class="card">
+            <header class="card-header">
+                <h2 class="card-title">Platform Status</h2>
+            </header>
+            <div class="card-body">
+                <ul class="data-list">
+                    <li class="data-item">
+                        <span class="data-item-key">Platform Status</span>
+                        <span class="data-item-value"><span class="badge badge-success">Operational</span></span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
 
 </body>
 

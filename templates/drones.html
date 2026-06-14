@@ -1,37 +1,75 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Drones</title>
+    <link rel="stylesheet" href="/static/style.css" />
 </head>
 
 <body>
 
-<h1>Drone Management</h1>
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="/" class="nav-brand">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="7" height="7" rx="1"/>
+                    <rect x="14" y="3" width="7" height="7" rx="1"/>
+                    <rect x="3" y="14" width="7" height="7" rx="1"/>
+                    <rect x="14" y="14" width="7" height="7" rx="1"/>
+                </svg>
+                DroneRoute Cloud
+            </a>
+            <div class="nav-links">
+                <a href="/" class="nav-link">Dashboard</a>
+                <a href="/drones" class="nav-link active">Drones</a>
+                <a href="/deliveries" class="nav-link">Deliveries</a>
+                <a href="/monitoring" class="nav-link">Monitoring</a>
+                <a href="/pricing" class="nav-link">Pricing</a>
+                <a href="/reports" class="nav-link">Reports</a>
+                <a href="/login" class="nav-link">Login</a>
+            </div>
+        </div>
+    </nav>
 
-<table border="1">
+    <main class="container">
+        <header class="page-header">
+            <h1 class="page-title">Drone Management</h1>
+            <p class="page-subtitle">Fleet overview and status</p>
+        </header>
 
-<tr>
-    <th>ID</th>
-    <th>Name</th>
-    <th>Battery</th>
-    <th>Status</th>
-</tr>
+        <section class="card">
+            <header class="card-header">
+                <h2 class="card-title">Drone Fleet</h2>
+            </header>
+            <div class="card-body">
+                <div class="table-container">
+                    <table>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Battery</th>
+                            <th>Status</th>
+                        </tr>
 
-{% for drone in drones %}
+                        {% for drone in drones %}
 
-<tr>
+                        <tr>
+                            <td>{{ drone[0] }}</td>
+                            <td>{{ drone[1] }}</td>
+                            <td>{{ drone[2] }}</td>
+                            <td>{{ drone[3] }}</td>
+                        </tr>
 
-<td>{{ drone[0] }}</td>
-<td>{{ drone[1] }}</td>
-<td>{{ drone[2] }}</td>
-<td>{{ drone[3] }}</td>
+                        {% endfor %}
 
-</tr>
-
-{% endfor %}
-
-</table>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
 
 </body>
+
 </html>

@@ -1,45 +1,99 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>DroneRoute Cloud</title>
+    <link rel="stylesheet" href="/static/style.css" />
 </head>
 
 <body>
 
-    <h1>DroneRoute Aerial Delivery Cloud</h1>
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="/" class="nav-brand">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="7" height="7" rx="1"/>
+                    <rect x="14" y="3" width="7" height="7" rx="1"/>
+                    <rect x="3" y="14" width="7" height="7" rx="1"/>
+                    <rect x="14" y="14" width="7" height="7" rx="1"/>
+                </svg>
+                DroneRoute Cloud
+            </a>
+            <div class="nav-links">
+                <a href="/" class="nav-link active">Dashboard</a>
+                <a href="/drones" class="nav-link">Drones</a>
+                <a href="/deliveries" class="nav-link">Deliveries</a>
+                <a href="/monitoring" class="nav-link">Monitoring</a>
+                <a href="/pricing" class="nav-link">Pricing</a>
+                <a href="/reports" class="nav-link">Reports</a>
+                <a href="/login" class="nav-link">Login</a>
+            </div>
+        </div>
+    </nav>
 
-    <h2>Centralized Operations Dashboard</h2>
+    <main class="container">
+        <header class="page-header">
+            <h1 class="page-title">DroneRoute Aerial Delivery Cloud</h1>
+            <p class="page-subtitle">Centralized Operations Dashboard</p>
+        </header>
 
-    <hr>
+        <section class="stats-grid">
+            <article class="stat-card">
+                <p class="stat-label">Total Drones</p>
+                <p class="stat-value">{{ drones }}</p>
+            </article>
+            <article class="stat-card">
+                <p class="stat-label">Total Deliveries</p>
+                <p class="stat-value">{{ deliveries }}</p>
+            </article>
+            <article class="stat-card">
+                <p class="stat-label">System Status</p>
+                <p class="stat-value"><span class="badge badge-success">Online</span></p>
+            </article>
+            <article class="stat-card">
+                <p class="stat-label">Cloud Platform</p>
+                <p class="stat-value"><span class="badge badge-success">Active</span></p>
+            </article>
+        </section>
 
-    <h3>Quick Navigation</h3>
+        <section class="card">
+            <header class="card-header">
+                <h2 class="card-title">Quick Navigation</h2>
+            </header>
+            <div class="card-body">
+                <ul class="data-list">
+                    <li class="data-item">
+                        <span class="data-item-key">Drone Management</span>
+                        <span class="data-item-value"><a href="/drones" class="nav-link" style="padding:0;">View &rarr;</a></span>
+                    </li>
+                    <li class="data-item">
+                        <span class="data-item-key">Delivery Management</span>
+                        <span class="data-item-value"><a href="/deliveries" class="nav-link" style="padding:0;">View &rarr;</a></span>
+                    </li>
+                    <li class="data-item">
+                        <span class="data-item-key">Monitoring</span>
+                        <span class="data-item-value"><a href="/monitoring" class="nav-link" style="padding:0;">View &rarr;</a></span>
+                    </li>
+                    <li class="data-item">
+                        <span class="data-item-key">Pricing</span>
+                        <span class="data-item-value"><a href="/pricing" class="nav-link" style="padding:0;">View &rarr;</a></span>
+                    </li>
+                    <li class="data-item">
+                        <span class="data-item-key">Reports</span>
+                        <span class="data-item-value"><a href="/reports" class="nav-link" style="padding:0;">View &rarr;</a></span>
+                    </li>
+                    <li class="data-item">
+                        <span class="data-item-key">User Login</span>
+                        <span class="data-item-value"><a href="/login" class="nav-link" style="padding:0;">View &rarr;</a></span>
+                    </li>
+                </ul>
+            </div>
+        </section>
 
-    <ul>
-        <li><a href="/drones">Drone Management</a></li>
-        <li><a href="/deliveries">Delivery Management</a></li>
-        <li><a href="/monitoring">Monitoring</a></li>
-        <li><a href="/pricing">Pricing</a></li>
-        <li><a href="/reports">Reports</a></li>
-        <li><a href="/login">User Login</a></li>
-        
-    </ul>
-
-    <hr>
-
-    <h3>Platform Overview</h3>
-
-    <p>Total Drones : {{ drones }}</p>
-
-    <p>Total Deliveries : {{ deliveries }}</p>
-
-    <p>System Status : Online</p>
-
-    <p>Cloud Platform : Active</p>
-
-    <hr>
-
-    <p>DroneRoute Cloud Monitoring System</p>
+        <p class="page-subtitle" style="text-align:center; margin-top: 1rem;">DroneRoute Cloud Monitoring System</p>
+    </main>
 
 </body>
 

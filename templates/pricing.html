@@ -1,50 +1,86 @@
 <!DOCTYPE html>
-
-<html>
+<html lang="en">
 
 <head>
-
-<title>Pricing</title>
-
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pricing</title>
+    <link rel="stylesheet" href="/static/style.css" />
 </head>
 
 <body>
 
-<h1>AWS Infrastructure Estimate</h1>
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="/" class="nav-brand">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="7" height="7" rx="1"/>
+                    <rect x="14" y="3" width="7" height="7" rx="1"/>
+                    <rect x="3" y="14" width="7" height="7" rx="1"/>
+                    <rect x="14" y="14" width="7" height="7" rx="1"/>
+                </svg>
+                DroneRoute Cloud
+            </a>
+            <div class="nav-links">
+                <a href="/" class="nav-link">Dashboard</a>
+                <a href="/drones" class="nav-link">Drones</a>
+                <a href="/deliveries" class="nav-link">Deliveries</a>
+                <a href="/monitoring" class="nav-link">Monitoring</a>
+                <a href="/pricing" class="nav-link active">Pricing</a>
+                <a href="/reports" class="nav-link">Reports</a>
+                <a href="/login" class="nav-link">Login</a>
+            </div>
+        </div>
+    </nav>
 
-<table border="1">
+    <main class="container">
+        <header class="page-header">
+            <h1 class="page-title">AWS Infrastructure Estimate</h1>
+            <p class="page-subtitle">Monthly cost breakdown by service</p>
+        </header>
 
-<tr>
-<th>Service</th>
-<th>Monthly Cost</th>
-</tr>
+        <section class="card">
+            <header class="card-header">
+                <h2 class="card-title">Cost Breakdown</h2>
+            </header>
+            <div class="card-body">
+                <div class="table-container">
+                    <table>
+                        <tr>
+                            <th>Service</th>
+                            <th>Monthly Cost</th>
+                        </tr>
 
-<tr>
-<td>EC2</td>
-<td>$10</td>
-</tr>
+                        <tr>
+                            <td>EC2</td>
+                            <td>$10</td>
+                        </tr>
 
-<tr>
-<td>Storage</td>
-<td>$5</td>
-</tr>
+                        <tr>
+                            <td>Storage</td>
+                            <td>$5</td>
+                        </tr>
 
-<tr>
-<td>Networking</td>
-<td>$3</td>
-</tr>
+                        <tr>
+                            <td>Networking</td>
+                            <td>$3</td>
+                        </tr>
 
-<tr>
-<td>Monitoring</td>
-<td>$2</td>
-</tr>
+                        <tr>
+                            <td>Monitoring</td>
+                            <td>$2</td>
+                        </tr>
 
-<tr>
-<td>Backup</td>
-<td>$5</td>
-</tr>
+                        <tr>
+                            <td>Backup</td>
+                            <td>$5</td>
+                        </tr>
 
-</table>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
 
 </body>
 
