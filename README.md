@@ -14,7 +14,6 @@ The application is deployed on Amazon Web Services (AWS) using an EC2 Ubuntu ins
 
 ## ✨ Features
 
-- Secure Login System
 - Dashboard with delivery statistics
 - Drone Management
   - Add drones
